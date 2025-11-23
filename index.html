@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glass Effect</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="scene water-stage">
+      <section class="water-hero">
+        <div class="hero-copy">
+          <span class="pill">Liquid glass concept</span>
+          <h1>Water-sculpted glass with calm depth</h1>
+          <p>
+            Inspired by Apple’s liquid wallpapers, this hero blends layered
+            caustics, soft gradients, and floating halos to evoke droplets
+            suspended over polished glass. Tap the ripple to watch the surface
+            breathe.
+          </p>
+
+          <div class="cta-row">
+            <button id="ripple-trigger">Send ripple</button>
+            <button class="ghost" id="ambient-toggle">Toggle dusk</button>
+          </div>
+
+          <div class="flow-panel" aria-live="polite">
+            <div class="flow-head">
+              <div>
+                <p class="label">Ambient flow</p>
+                <p class="value">
+                  <span id="flow-readout">70%</span>
+                  <span id="flow-mood">calm</span>
+                </p>
+              </div>
+              <p class="microcopy">Dial the liquid drift</p>
+            </div>
+            <input
+              type="range"
+              id="flow-intensity"
+              min="20"
+              max="120"
+              value="70"
+              aria-label="Ambient flow intensity"
+            />
+          </div>
+
+          <div class="chip-row hero-chips">
+            <span class="chip">Nano-texture glass</span>
+            <span class="chip">Liquid bloom</span>
+            <span class="chip">TrueDepth glow</span>
+          </div>
+
+          <ul class="metrics">
+            <li>
+              <p class="label">Surface bloom</p>
+              <p class="value">+28%</p>
+            </li>
+            <li>
+              <p class="label">Ripple radius</p>
+              <p class="value">64px</p>
+            </li>
+            <li>
+              <p class="label">Glass tint</p>
+              <p class="value">#7dd7ff</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="device-stage">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="device-shell">
+            <div class="device-hardware">
+              <div class="glass-plate">
+                <span class="liquid liquid-top"></span>
+                <span class="liquid liquid-bottom"></span>
+                <span class="liquid liquid-highlight"></span>
+              </div>
+            </div>
+          </div>
+          <div class="water-rings">
+            <span class="ring ring-one"></span>
+            <span class="ring ring-two"></span>
+            <span class="ring ring-three"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="prism-lab" aria-label="Prism glass concept">
+        <div class="prism-intro">
+          <span class="pill pill-alt">Prism concept</span>
+          <h2>Halo glass matrix</h2>
+          <p>
+            A modular layout that refracts content like light through stacked
+            panels. Each tile bends color, depth, and data into a tactile grid
+            for hardware launches or portfolio highlights.
+          </p>
+
+          <div class="micro-chip-row">
+            <span class="chip">Iridescent grid</span>
+            <span class="chip">Tangent highlights</span>
+            <span class="chip">Depth-coded stats</span>
+          </div>
+        </div>
+
+        <div class="prism-grid">
+          <article class="prism-card primary">
+            <p class="label">Spectrum focus</p>
+            <h3>Photon clarity</h3>
+            <p class="card-copy">
+              Dual-layer glass hosts a calibrated bloom, keeping copy crisp
+              while the perimeter drifts between cyan and orchid.
+            </p>
+            <div class="stat-row">
+              <div>
+                <p class="label">Lux</p>
+                <p class="value">820</p>
+              </div>
+              <div>
+                <p class="label">Depth</p>
+                <p class="value">24mm</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="prism-card secondary">
+            <p class="label">Pulse queue</p>
+            <p class="value">03 active</p>
+            <p class="card-copy">
+              Tracks your staged reveals with a living neon spine.
+            </p>
+            <ul class="pulse-list">
+              <li>
+                <span class="dot"></span>
+                Studio blue
+                <span>ETA 2d</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                Mist chrome
+                <span>ETA 5d</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                Graphite pearl
+                <span>ETA 9d</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="prism-card tertiary">
+            <p class="label">Diffusion map</p>
+            <div class="diffusion">
+              <span class="bubble"></span>
+              <span class="bubble"></span>
+              <span class="bubble"></span>
+              <span class="bubble"></span>
+            </div>
+            <p class="card-copy">Layered rings hint at volumetric fog.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="aurora-deck" aria-label="Aurora glass concept">
+        <div class="aurora-head">
+          <span class="pill pill-contrast">Nebula concept</span>
+          <h2>Magnetic drift gallery</h2>
+          <p>
+            A dimensional strip inspired by Apple’s event bumpers—blended
+            auroras, orbiting specs, and a timeline rail that tracks how light
+            travels across the chassis.
+          </p>
+        </div>
+
+        <div class="aurora-grid">
+          <article
+            class="aurora-panel gradient-panel"
+            style="--panel-depth: 0.35"
+          >
+            <p class="label">Live waveform</p>
+            <div class="wave-stack">
+              <span class="wave wave-a"></span>
+              <span class="wave wave-b"></span>
+              <span class="wave wave-c"></span>
+            </div>
+            <p class="microcopy">Chromatic current synced to ambient flow</p>
+          </article>
+
+          <article
+            class="aurora-panel timeline-panel"
+            style="--panel-depth: 0.25"
+          >
+            <p class="label">Milestone arc</p>
+            <ol class="timeline">
+              <li>
+                <span class="tick">01</span>
+                <div>
+                  <p class="title">Pulse warmup</p>
+                  <p class="note">Bloom at 40%</p>
+                </div>
+                <span class="time">now</span>
+              </li>
+              <li>
+                <span class="tick">02</span>
+                <div>
+                  <p class="title">Glass sweep</p>
+                  <p class="note">Tint slides to polar blue</p>
+                </div>
+                <span class="time">+12m</span>
+              </li>
+              <li>
+                <span class="tick">03</span>
+                <div>
+                  <p class="title">Orbit sync</p>
+                  <p class="note">Halos align with spec drop</p>
+                </div>
+                <span class="time">+30m</span>
+              </li>
+            </ol>
+          </article>
+
+          <article class="aurora-panel spec-panel" style="--panel-depth: 0.2">
+            <p class="label">Spec drift</p>
+            <div class="spec-grid">
+              <div>
+                <p class="value">92%</p>
+                <p class="note">Transparency</p>
+              </div>
+              <div>
+                <p class="value">12.4k</p>
+                <p class="note">Lumens trace</p>
+              </div>
+              <div>
+                <p class="value">63°</p>
+                <p class="note">Halo arc</p>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="chip">Quantum glass</span>
+              <span class="chip">Soft bloom</span>
+              <span class="chip">Adaptive hue</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lumen-runway" aria-label="Lumen glass concept">
+        <div class="runway-intro">
+          <span class="pill pill-alt">Lumen concept</span>
+          <h2>Holo runway console</h2>
+          <p>
+            A cinematic slide where cards glide across a magnetic rail. It pairs
+            hero specs with capsule stories so you can tease colorways,
+            finishes, or launch phases with crisp telemetry.
+          </p>
+
+          <div class="runway-meta">
+            <div>
+              <p class="label">Chroma sweep</p>
+              <p class="value">4 tracks</p>
+            </div>
+            <div>
+              <p class="label">Halo cadence</p>
+              <p class="value">90 bpm</p>
+            </div>
+            <div>
+              <p class="label">Spectra rating</p>
+              <p class="value">A+</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="runway-grid">
+          <article class="runway-card hero-card">
+            <header>
+              <p class="label">Lead frame</p>
+              <span class="badge">Studio silver</span>
+            </header>
+            <h3>Pulse glass edition</h3>
+            <p>
+              Dual-glow chassis with volumetric refraction and a clouded edge
+              that shifts from mint to violet as you scroll.
+            </p>
+            <div class="rail">
+              <span class="rail-fill"></span>
+            </div>
+            <ul class="spec-chips">
+              <li>Gradient rail</li>
+              <li>ProMotion</li>
+              <li>Cold anodized</li>
+            </ul>
+          </article>
+
+          <article class="runway-card spotlight">
+            <p class="label">Orbit cue</p>
+            <h4>Frost bloom</h4>
+            <p>Reserved for matte white shells with arctic trim.</p>
+            <div class="orbit-specs">
+              <div>
+                <p class="value">38%</p>
+                <p class="note">Diffusion</p>
+              </div>
+              <div>
+                <p class="value">6.1"</p>
+                <p class="note">Panel span</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="runway-card spotlight">
+            <p class="label">Orbit cue</p>
+            <h4>Amber pulse</h4>
+            <p>Captures the warm crest phase of the halo timeline.</p>
+            <div class="orbit-specs">
+              <div>
+                <p class="value">64%</p>
+                <p class="note">Saturation</p>
+              </div>
+              <div>
+                <p class="value">7.2"</p>
+                <p class="note">Panel span</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="runway-card capsule">
+            <p class="label">Capsule cues</p>
+            <ul class="capsule-list">
+              <li>
+                <span class="dot"></span>
+                Drift intro
+                <span>+05s</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                Prism bloom
+                <span>+18s</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                Halo lock
+                <span>+32s</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="echo-horizon" aria-label="Echo glass concept">
+        <div class="echo-brief">
+          <span class="pill pill-contrast">Echo concept</span>
+          <h2>Pulse observatory</h2>
+          <p>
+            The final slate acts like a monitoring deck. A luminous core tracks
+            live refractions while a signal ledger logs every crest. Perfect to
+            close a deck with a sense of cinematic runway readiness.
+          </p>
+
+          <div class="echo-stats">
+            <div>
+              <p class="label">Phase</p>
+              <p class="value">Flux IV</p>
+            </div>
+            <div>
+              <p class="label">Halo tempo</p>
+              <p class="value">118hz</p>
+            </div>
+            <div>
+              <p class="label">Refraction grade</p>
+              <p class="value">S-tier</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="echo-console">
+          <header>
+            <p class="label">Signal canopy</p>
+            <span class="badge live">Live sweep</span>
+          </header>
+
+          <div class="echo-rings">
+            <span class="halo halo-a"></span>
+            <span class="halo halo-b"></span>
+            <span class="halo halo-c"></span>
+            <div class="core">
+              <p>Glass flux</p>
+              <strong>72%</strong>
+            </div>
+          </div>
+
+          <div class="echo-scale">
+            <span>00</span>
+            <span>25</span>
+            <span>50</span>
+            <span>75</span>
+            <span>100</span>
+          </div>
+        </div>
+
+        <div class="signal-feed">
+          <p class="label">Signal feed</p>
+          <ul class="signal-list">
+            <li>
+              <div>
+                <p class="title">Arc zero</p>
+                <p class="note">Prime tint stabilized</p>
+              </div>
+              <span class="time">+00:12</span>
+            </li>
+            <li>
+              <div>
+                <p class="title">Halo crest</p>
+                <p class="note">Orbital hue synced</p>
+              </div>
+              <span class="time">+04:08</span>
+            </li>
+            <li>
+              <div>
+                <p class="title">Prism lock</p>
+                <p class="note">Spec window armed</p>
+              </div>
+              <span class="time">+08:44</span>
+            </li>
+            <li>
+              <div>
+                <p class="title">Final bloom</p>
+                <p class="note">Deck ready pulse</p>
+              </div>
+              <span class="time">+12:10</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
